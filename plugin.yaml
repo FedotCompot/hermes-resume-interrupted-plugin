@@ -1,0 +1,5 @@
+name: resume-interrupted
+version: 1.3.1
+description: "Resume every restart-interrupted chat on the next boot the way upstream's boot resume (hermes-agent #171053) does, on Hermes 1.0.4: pending-only admission check, forced and logged shutdown resume mark, a durable shutdown journal, startup resume of local Desktop chats through the session FIFO, boot resume of chats whose lost turn was settled or resolved as /discard, bounded by desktop.auto_continue (enabled, freshness_minutes, max_attempts) with one resume per interruption, a pre-dispatch re-check and no resume of a stopped, closed or already answered turn; per-profile gateway.auto_resume_interrupted and gateway.resume_recovery_note resolved as upstream; and re-run cron occurrences a gateway stop interrupted (cron.retry_interrupted, 60/300/900 s)."
+author: hierarchy40
+requires_hermes: ">=1.0.4"
